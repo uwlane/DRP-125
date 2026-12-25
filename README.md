@@ -43,9 +43,10 @@ streamlit run app.py
 
 ## Struktur folder
 
-```
+```text
 Dashboard python/
 ├── .venv/                       # Virtual environment Python
+├── catatan/                     # Word studi kasus (.docx)
 ├── data/                        # Data mentah (Coffe_sales.csv) & hasil bersih (Coffe_sales_bersih_3.csv)
 ├── hasil_analisis/              # Rekap output analisis CSV (01_kpi_utama.csv s.d. 08_tabel_silang.csv)
 ├── 01. hapus_duplikat.py        # Skrip pembersihan data duplikat
